@@ -1,7 +1,7 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/adhd-hero-dark.svg">
-  <img alt="Hemanth Yadav: 💻 Full-Stack Developer | Building cool projects &amp; learning new tech daily | 🚀 Open source contributor. Cinematic title card: a camera's autofocus hunts through notifications, open tabs and a sticky note reading “what if I rewrote it in Rust?”, then locks onto the name." src="./assets/adhd-hero-light.svg" width="100%">
+  <img alt="Hemanth Yadav: 💻 Full-Stack Developer | Building cool projects &amp; learning new tech daily | 🚀 Open source contributor. Cinematic title card: a camera's autofocus hunts through notifications, open tabs and a sticky note reading “cooking something generational rn 🥀”, then locks onto the name." src="./assets/adhd-hero-light.svg" width="100%">
 </picture>
 </p>
 
@@ -13,7 +13,7 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/adhd-signal-dark.svg">
-  <img alt="The last 365 days as a seismograph: 40 contributions on 13 active days, biggest hyperfocus episode 3 days and 13 contributions. Longest streak 2 days, 5 stars, 2 followers, 1 years on GitHub. Languages: HTML 57%, Python 43%." src="./assets/adhd-signal-light.svg" width="100%">
+  <img alt="The last 365 days as a seismograph: 47 contributions on 14 active days, biggest hyperfocus episode 3 days and 13 contributions. Longest streak 2 days, 5 stars, 2 followers, 1 years on GitHub. Languages: HTML 57%, Python 42%, JavaScript 1%." src="./assets/adhd-signal-light.svg" width="100%">
 </picture>
 </p>
 
@@ -44,6 +44,6 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/adhd-end-dark.svg">
-  <img alt="A film slate snaps shut: that's a wrap. Thanks for your attention. I know it’s a limited resource." src="./assets/adhd-end-light.svg" width="100%">
+  <img alt="A film slate snaps shut: that's a wrap. appreciate y'all tuning in🥀 i know it's scarce resource ngl" src="./assets/adhd-end-light.svg" width="100%">
 </picture>
 </p>
