@@ -1,26 +1,26 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/adhd-hero-dark.svg">
-  <img alt="Hemanth Yadav: 💻 Full-Stack Developer | Building cool projects &amp; learning new tech daily | 🚀 Open source contributor. Cinematic title card: a camera's autofocus hunts through notifications, open tabs and a sticky note reading “cooking something generational rn 🥀”, then locks onto the name." src="./assets/adhd-hero-light.svg" width="100%">
+  <img alt="Hemanth Yadav: 💻 Full-Stack Developer | Building cool projects &amp; learning new tech daily | 🚀 Open source contributor. Cinematic title card: a camera's autofocus hunts through notifications, open tabs and a sticky note reading “what if I rewrote it in Rust?”, then locks onto the name." src="./assets/adhd-hero-light.svg" width="100%">
 </picture>
 </p>
 
 <p align="center"><b>Hemanth Yadav</b> · 💻 Full-Stack Developer | Building cool projects &amp; learning new tech daily | 🚀 Open source contributor</p>
-<p align="center"><a href="https://www.linkedin.com/in/hemanth-yadav-a49aa7388?utm_source=share_via&amp;utm_content=profile&amp;utm_medium=member_android"><img src="./assets/links/website.svg" alt="linkedin.com" height="28"></a> <a href="mailto:aaahemanthyadav1689@gmail.com"><img src="./assets/links/email.svg" alt="aaahemanthyadav1689@gmail.com" height="28"></a></p>
+<p align="center"><a href="https://www.linkedin.com/in/aprexxia/"><img src="./assets/links/website.svg" alt="linkedin.com" height="28"></a> <a href="mailto:aaahemanthyadav1689@gmail.com"><img src="./assets/links/email.svg" alt="aaahemanthyadav1689@gmail.com" height="28"></a></p>
 
 #### Signal
 
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/adhd-signal-dark.svg">
-  <img alt="The last 365 days as a seismograph: 48 contributions on 14 active days, biggest hyperfocus episode 3 days and 13 contributions. Longest streak 2 days, 5 stars, 2 followers, 1 years on GitHub. Languages: HTML 57%, Python 42%, JavaScript 1%." src="./assets/adhd-signal-light.svg" width="100%">
+  <img alt="The last 365 days as a seismograph: 57 contributions on 15 active days, biggest hyperfocus episode 2 days and 17 contributions. Longest streak 2 days, 8 stars, 2 followers, 1 years on GitHub. Languages: Python 53%, HTML 47%, JavaScript 1%." src="./assets/adhd-signal-light.svg" width="100%">
 </picture>
 </p>
 
 <details>
 <summary><sub>Reading the signal</sub></summary>
 
-- **Seismograph:** one swing of the pen per day of the last 365. The bigger the swing, the busier the day. Orange bands mark hyperfocus episodes, the most intense runs of back-to-back busy days. The biggest, HF-1, ran 3 days and logged 13 contributions.
+- **Seismograph:** one swing of the pen per day of the last 365. The bigger the swing, the busier the day. Orange bands mark hyperfocus episodes, the most intense runs of back-to-back busy days. The biggest, HF-1, ran 2 days and logged 17 contributions.
 - **Time, as experienced:** there are two times, now and not now. The bars under the clock are contributions by weekday (busiest: Thu).
 - **Counters:** longest streak, contributions in the last 12 months, active days, stars, followers and years on GitHub.
 - **Dopamine by source:** language share by bytes across public repositories.
@@ -32,18 +32,18 @@
 
 #### Open tabs
 
-- `TAB 01` **[aprexxia-privacy](https://github.com/aprexxia/aprexxia-privacy)**  
+- `TAB 01` **[Aprexia](https://github.com/aprexxia/Aprexia)** · Aprexia: a simpler UI language that compiles to HTML.  
+  <sub>Python · ★ 1</sub>
+- `TAB 02` **[aprexxia-privacy](https://github.com/aprexxia/aprexxia-privacy)**  
   <sub>HTML · ★ 1</sub>
-- `TAB 02` **[aprexxia-terms](https://github.com/aprexxia/aprexxia-terms)**  
+- `TAB 03` **[aprexxia-terms](https://github.com/aprexxia/aprexxia-terms)**  
   <sub>HTML · ★ 1</sub>
-- `TAB 03` **[Mr.Doc](https://github.com/aprexxia/Mr.Doc)** · Mr.Doc is an AI-powered personal health copilot that analyzes medical records, lab reports, and prescriptions. Features multimodal OCR, plain-language insights, multilingual support (EN, HI, TE, TA), voice interaction, and FHIR export.  
+- `TAB 04` **[Mr.Doc](https://github.com/aprexxia/Mr.Doc)** · Mr.Doc is an AI-powered personal health copilot that analyzes medical records, lab reports, and prescriptions. Features multimodal OCR, plain-language insights, multilingual support (EN, HI, TE, TA), voice interaction, and FHIR export.  
   <sub>★ 1</sub>
-- `TAB 04` **[skyline-weather](https://github.com/aprexxia/skyline-weather)**  
-  <sub>HTML · ★ 1</sub>
 
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/adhd-end-dark.svg">
-  <img alt="A film slate snaps shut: that's a wrap. appreciate y'all tuning in🥀 i know it's scarce resource ngl" src="./assets/adhd-end-light.svg" width="100%">
+  <img alt="A film slate snaps shut: that's a wrap. Thanks for your attention. I know it’s a limited resource." src="./assets/adhd-end-light.svg" width="100%">
 </picture>
 </p>
