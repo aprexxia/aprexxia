@@ -13,14 +13,14 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/adhd-signal-dark.svg">
-  <img alt="The last 365 days as a seismograph: 57 contributions on 15 active days, biggest hyperfocus episode 2 days and 17 contributions. Longest streak 2 days, 8 stars, 2 followers, 1 years on GitHub. Languages: Python 53%, HTML 47%, JavaScript 1%." src="./assets/adhd-signal-light.svg" width="100%">
+  <img alt="The last 365 days as a seismograph: 78 contributions on 16 active days, biggest hyperfocus episode 3 days and 38 contributions. Longest streak 3 days, 14 stars, 2 followers, 1 years on GitHub. Languages: Python 99%, HTML 0%, PowerShell 0%, CSS 0%, JavaScript 0%." src="./assets/adhd-signal-light.svg" width="100%">
 </picture>
 </p>
 
 <details>
 <summary><sub>Reading the signal</sub></summary>
 
-- **Seismograph:** one swing of the pen per day of the last 365. The bigger the swing, the busier the day. Orange bands mark hyperfocus episodes, the most intense runs of back-to-back busy days. The biggest, HF-1, ran 2 days and logged 17 contributions.
+- **Seismograph:** one swing of the pen per day of the last 365. The bigger the swing, the busier the day. Orange bands mark hyperfocus episodes, the most intense runs of back-to-back busy days. The biggest, HF-1, ran 3 days and logged 38 contributions.
 - **Time, as experienced:** there are two times, now and not now. The bars under the clock are contributions by weekday (busiest: Thu).
 - **Counters:** longest streak, contributions in the last 12 months, active days, stars, followers and years on GitHub.
 - **Dopamine by source:** language share by bytes across public repositories.
@@ -32,14 +32,14 @@
 
 #### Open tabs
 
-- `TAB 01` **[Aprexia](https://github.com/aprexxia/Aprexia)** · Aprexia: a simpler UI language that compiles to HTML.  
+- `TAB 01` **[Aprexia](https://github.com/aprexxia/Aprexia)** · Aprexia ( .apx): a simpler UI language that compiles to HTML.  
   <sub>Python · ★ 1</sub>
-- `TAB 02` **[aprexxia-privacy](https://github.com/aprexxia/aprexxia-privacy)**  
+- `TAB 02` **[Article-](https://github.com/aprexxia/Article-)**  
   <sub>HTML · ★ 1</sub>
-- `TAB 03` **[aprexxia-terms](https://github.com/aprexxia/aprexxia-terms)**  
-  <sub>HTML · ★ 1</sub>
-- `TAB 04` **[Mr.Doc](https://github.com/aprexxia/Mr.Doc)** · Mr.Doc is an AI-powered personal health copilot that analyzes medical records, lab reports, and prescriptions. Features multimodal OCR, plain-language insights, multilingual support (EN, HI, TE, TA), voice interaction, and FHIR export.  
+- `TAB 03` **[SMA-aprexxia](https://github.com/aprexxia/SMA-aprexxia)** · GitHub profile README  
   <sub>★ 1</sub>
+- `TAB 04` **[SMA-Prompt-Vault](https://github.com/aprexxia/SMA-Prompt-Vault)**  
+  <sub>HTML · ★ 1</sub>
 
 <p align="center">
 <picture>
