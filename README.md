@@ -32,13 +32,18 @@
 
 #### Open tabs
 
-- `TAB 01` **[Aprexia](https://github.com/aprexxia/Aprexia)** · Aprexia ( .apx): a simpler UI language that compiles to HTML.  
+- `TAB 01` **[Aprexia](https://github.com/aprexxia/Aprexia)** · A lightweight UI domain-specific language (.apx) designed to simplify front-end development by compiling directly to clean HTML.<br>
   <sub>Python · ★ 1</sub>
-- `TAB 02` **[Mr.Doc](https://github.com/aprexxia/Mr.Doc)** · Mr.Doc is an AI-powered personal health copilot that analyzes medical records, lab reports, and prescriptions. Features multimodal OCR, plain-language insights, multilingual support (EN, HI, TE, TA), voice interaction, and FHIR export.  
-  <sub>★ 1</sub>
-- `TAB 03` **[skyline-weather](https://github.com/aprexxia/skyline-weather)**  
-  <sub>HTML · ★ 1</sub>
-- `TAB 04` **[DSA-from-scratch](https://github.com/aprexxia/DSA-from-scratch)** · Personal learning repository tracking my daily progress, code implementations, and problem solutions in Data Structures and Algorithms.  
+  
+- `TAB 02` **[Mr.Doc](https://github.com/aprexxia/Mr.Doc)** · Mr.Doc is an AI-powered personal health copilot that analyzes medical records, lab reports, and prescriptions. Features multimodal OCR, plain-language insights, multilingual support (EN, HI, TE, TA), voice interaction, and FHIR export.<br>
+  <sub>Python · ★ 1</sub>
+
+  
+- `TAB 03` **[project-indrachan](https://github.com/aprexxia/projectindrachan)** · Indrachan is a Python-based Discord bot designed to warmly welcome new members with custom greetings as soon as they join the server. Beyond onboarding, it hangs out in general chat to keep conversations lively with casual, natural responses. It serves as a simple, lightweight companion to boost community engagement and make your server feel more alive.<br>
+  <sub>Python · ★ 1</sub>
+
+  
+- `TAB 04` **[DSA-from-scratch](https://github.com/aprexxia/DSA-from-scratch)** · A structured repository documenting my daily progress, from-scratch implementations, and problem-solving approaches in Data Structures and Algorithms.<br> 
   <sub>Python · ★ 1</sub>
 
 <p align="center">
