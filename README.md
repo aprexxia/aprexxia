@@ -1,7 +1,7 @@
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/adhd-hero-dark.svg">
-  <img alt="Hemanth Yadav: 💻 Full-Stack Developer | Building cool projects &amp; learning new tech daily | 🚀 Open source contributor. Cinematic title card: a camera's autofocus hunts through notifications, open tabs and a sticky note reading “what if I rewrote it in Rust?”, then locks onto the name." src="./assets/adhd-hero-light.svg" width="100%">
+  <img alt="Hemanth Yadav: 💻 Full-Stack Developer | Building cool projects &amp; learning new tech daily | 🚀 Open source contributor. Cinematic title card: a camera's autofocus hunts through notifications, open tabs and a sticky note reading “cooking something generational rn 🥀”, then locks onto the name." src="./assets/adhd-hero-light.svg" width="100%">
 </picture>
 </p>
 
@@ -34,16 +34,16 @@
 
 - `TAB 01` **[Aprexia](https://github.com/aprexxia/Aprexia)** · Aprexia ( .apx): a simpler UI language that compiles to HTML.  
   <sub>Python · ★ 1</sub>
-- `TAB 02` **[Article-](https://github.com/aprexxia/Article-)**  
+- `TAB 02` **[aprexxia-terms](https://github.com/aprexxia/aprexxia-terms)**  
   <sub>HTML · ★ 1</sub>
-- `TAB 03` **[SMA-aprexxia](https://github.com/aprexxia/SMA-aprexxia)** · GitHub profile README  
+- `TAB 03` **[Mr.Doc](https://github.com/aprexxia/Mr.Doc)** · Mr.Doc is an AI-powered personal health copilot that analyzes medical records, lab reports, and prescriptions. Features multimodal OCR, plain-language insights, multilingual support (EN, HI, TE, TA), voice interaction, and FHIR export.  
   <sub>★ 1</sub>
-- `TAB 04` **[SMA-Prompt-Vault](https://github.com/aprexxia/SMA-Prompt-Vault)**  
-  <sub>HTML · ★ 1</sub>
+- `TAB 04` **[DSA-from-scratch](https://github.com/aprexxia/DSA-from-scratch)** · Personal learning repository tracking my daily progress, code implementations, and problem solutions in Data Structures and Algorithms.  
+  <sub>Python · ★ 1</sub>
 
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/adhd-end-dark.svg">
-  <img alt="A film slate snaps shut: that's a wrap. Thanks for your attention. I know it’s a limited resource." src="./assets/adhd-end-light.svg" width="100%">
+  <img alt="A film slate snaps shut: that's a wrap. appreciate y'all tuning in🥀 i know it's scarce resource ngl" src="./assets/adhd-end-light.svg" width="100%">
 </picture>
 </p>
