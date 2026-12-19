@@ -34,10 +34,10 @@
 
 - `TAB 01` **[Aprexia](https://github.com/aprexxia/Aprexia)** · Aprexia ( .apx): a simpler UI language that compiles to HTML.  
   <sub>Python · ★ 1</sub>
-- `TAB 02` **[aprexxia-terms](https://github.com/aprexxia/aprexxia-terms)**  
-  <sub>HTML · ★ 1</sub>
-- `TAB 03` **[Mr.Doc](https://github.com/aprexxia/Mr.Doc)** · Mr.Doc is an AI-powered personal health copilot that analyzes medical records, lab reports, and prescriptions. Features multimodal OCR, plain-language insights, multilingual support (EN, HI, TE, TA), voice interaction, and FHIR export.  
+- `TAB 02` **[Mr.Doc](https://github.com/aprexxia/Mr.Doc)** · Mr.Doc is an AI-powered personal health copilot that analyzes medical records, lab reports, and prescriptions. Features multimodal OCR, plain-language insights, multilingual support (EN, HI, TE, TA), voice interaction, and FHIR export.  
   <sub>★ 1</sub>
+- `TAB 03` **[skyline-weather](https://github.com/aprexxia/skyline-weather)**  
+  <sub>HTML · ★ 1</sub>
 - `TAB 04` **[DSA-from-scratch](https://github.com/aprexxia/DSA-from-scratch)** · Personal learning repository tracking my daily progress, code implementations, and problem solutions in Data Structures and Algorithms.  
   <sub>Python · ★ 1</sub>
 
